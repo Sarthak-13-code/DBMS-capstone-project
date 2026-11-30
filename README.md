@@ -1,1 +1,1 @@
-# DBMS-capstone-project
+# Python-Mini-Project
